@@ -1,0 +1,17 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/211f2d32-bb0b-4334-a586-e0a53fe9e45c/vocabulary",
+  "projectIri": "bf4b9169-1967-4fd7-b3aa-61e1a797a3c3",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Data Specification Vocabulary (DSV)"
+    },
+    "documentBaseUrl": "https://mff-uk.github.io/data-specification-vocabulary/dsv/"
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
